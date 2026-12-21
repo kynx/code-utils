@@ -72,7 +72,7 @@ abstract class AbstractUniqueLabeler
         if ($this->caseSensitive) {
             $key = array_search($needle, $haystack, true);
         } else {
-            $key = array_search(strtolower($needle), array_map('strtolower', $haystack));
+            $key = array_search(strtolower($needle), array_map('strtolower', $haystack), true);
         }
 
         assert(is_string($key));
